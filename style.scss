@@ -1,0 +1,288 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+header {
+  background-color: #1f2937;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1rem;
+  height: 15vh;
+
+  .btnAdote {
+    text-decoration: none;
+    background-color: #f97415;
+    color: #ffffff;
+    padding: 1rem;
+    font-size: 1.25rem;
+    border-radius: 10px;
+    font-weight: 700;
+    border: none;
+    cursor: pointer;
+  }
+}
+
+.banner {
+  height: 80vh;
+}
+
+article {
+  display: flex;
+  justify-content: space-evenly;
+  align-items: center;
+  height: 50vh;
+
+  .infoPet {
+    width: 35%;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-evenly;
+
+    #nomeDoPet {
+      color: #f97415;
+      font-size: 3.75rem;
+    }
+
+    #descricao {
+      font-size: 1.5rem;
+    }
+  }
+
+  #fotoGrande {
+    width: 40%;
+    border-radius: 1rem;
+  }
+}
+
+.galeria {
+  display: flex;
+  justify-content: space-evenly;
+}
+
+.pet {
+  width: 20%;
+  height: 25vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-evenly;
+  align-items: center;
+
+  .descricao,
+  .nome {
+    display: none;
+  }
+}
+
+.imgPet {
+  width: 50%;
+  height: 20vh;
+  border-radius: 100%;
+  cursor: pointer;
+}
+
+.sectionFormulario {
+  background-color: #f59f0a;
+  color: #ffffff;
+  padding: 2rem;
+  .cabecalhoSection {
+    text-align: center;
+    width: 58rem;
+    margin: auto;
+    h2 {
+      font-size: 2.5rem;
+    }
+    p {
+      font-size: 1.5rem;
+
+      margin: auto;
+    }
+  }
+  form {
+    margin: auto;
+    width: 32rem;
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+    p {
+      font-size: 1.7rem;
+      padding-bottom: 1rem;
+      font-weight: bold;
+    }
+    #email,
+    #telefone,
+    #nome,
+    #nomeAnimal {
+      padding: 0.5rem;
+      border-radius: 0.5rem;
+      border: none;
+      font-size: 1rem;
+      width: 100%;
+    }
+    .boxAnimalEscolhido {
+      display: flex;
+      gap: 1rem;
+      label {
+        font-size: 1.5rem;
+      }
+    }
+    .botaoFormulario {
+      border: none;
+      border-radius: 6px;
+      padding: 0.5rem;
+      background-color: #f97415;
+      color: #ffffff;
+      font-size: 2rem;
+      font-weight: 500;
+    }
+  }
+}
+footer {
+  background: #1f2937;
+  color: #ffffff;
+  section {
+    padding: 1rem;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    div {
+      display: flex;
+      gap: 1rem;
+    }
+  }
+  .footerCopyright {
+    border-top: 1px solid #4b5563;
+    color: #9ca3af;
+  }
+}
+
+@media (max-width: 768px) {
+  header {
+    padding: 0.75rem;
+    height: auto;
+    min-height: 10vh;
+
+    img {
+      max-width: 120px;
+      height: auto;
+    }
+
+    .btnAdote {
+      padding: 0.75rem 1rem;
+      font-size: 1rem;
+    }
+  }
+
+  .banner {
+    height: auto;
+    min-height: auto;
+  }
+
+  article {
+    flex-direction: column-reverse;
+    height: auto;
+    padding: 2rem 1rem;
+    gap: 2rem;
+
+    .infoPet {
+      width: 100%;
+      display: flex;
+      flex-direction: column;
+      gap: 1rem;
+
+      #nomeDoPet {
+        font-size: 2rem;
+      }
+
+      #descricao {
+        font-size: 1rem;
+      }
+    }
+
+    #fotoGrande {
+      width: 90%;
+      max-width: 400px;
+    }
+  }
+
+  .galeria {
+    background: #2c2e96;
+    flex-wrap: wrap;
+    gap: 1.5rem;
+    padding: 2rem 1rem;
+    justify-content: center;
+  }
+
+  .pet {
+    width: 45%;
+    min-width: 150px;
+    height: auto;
+    padding: 1rem;
+  }
+
+  .imgPet {
+    width: 80%;
+    height: auto;
+    aspect-ratio: 1;
+  }
+
+  .sectionFormulario {
+    padding: 2rem 1rem;
+
+    .cabecalhoSection {
+      width: 100%;
+      padding: 0 1rem;
+
+      h2 {
+        font-size: 1.75rem;
+      }
+
+      p {
+        display: none;
+        font-size: 1.25rem;
+      }
+    }
+
+    form {
+      width: 100%;
+      max-width: 100%;
+
+      p {
+        font-size: 1.25rem;
+      }
+
+      .botaoFormulario {
+        font-size: 1.5rem;
+      }
+    }
+  }
+
+  footer {
+    section {
+      justify-content: space-between;
+      text-align: center;
+
+      img {
+        max-width: 120px;
+      }
+
+      .mensagemFooter {
+        display: none;
+      }
+
+      div {
+        justify-content: center;
+      }
+    }
+
+    .footerCopyright {
+      p {
+        font-size: 0.85rem;
+        padding: 1rem;
+        text-align: center;
+      }
+    }
+  }
+}
